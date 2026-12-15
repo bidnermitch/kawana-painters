@@ -261,7 +261,9 @@
             <textarea id="f-details" name="details" rows="4" placeholder="Rooms or areas, approximate size, preferred timing"></textarea>
           </div>
           <button class="btn btn-lg full" type="submit">Send enquiry <span aria-hidden="true">→</span></button>
-          <p class="hint full">Opens your email app with your details ready to send.</p>
+          <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="form-status full" id="form-status" role="status" aria-live="polite"></p>
+          <p class="hint full">Prefer to talk? Call <a href="tel:+61477845942">0477 845 942</a>.</p>
         </form>
       </div>
     </section>
@@ -299,20 +301,54 @@
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
 
-    document.getElementById('quote-form').addEventListener('submit', function (e) {
+    // Quote form: emailed to Kawana Painters via FormSubmit (free, no account needed).
+    var form = document.getElementById('quote-form');
+    var statusEl = document.getElementById('form-status');
+    var submitBtn = form.querySelector('button[type="submit"]');
+
+    function showStatus(kind, msg) {
+      statusEl.className = 'form-status full ' + kind;
+      statusEl.textContent = msg;
+    }
+
+    form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var f = new FormData(this);
-      var body = [
-        'Name: ' + f.get('name'),
-        'Phone: ' + f.get('phone'),
-        'Suburb: ' + f.get('suburb'),
-        'Project type: ' + f.get('job'),
-        '',
-        f.get('details') || ''
-      ].join('\n');
-      var subject = 'Quote request: ' + f.get('job') + ', ' + f.get('suburb');
-      window.location.href = 'mailto:bidnermitch@gmail.com?subject=' +
-        encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      var f = new FormData(form);
+      if (f.get('_honey')) return; // spam bot filled the hidden field
+
+      submitBtn.disabled = true;
+      submitBtn.firstChild.textContent = 'Sending… ';
+      showStatus('', '');
+
+      fetch('https://formsubmit.co/ajax/bidnermitch@gmail.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          _subject: 'New quote request: ' + f.get('job') + ', ' + f.get('suburb'),
+          _template: 'table',
+          Name: f.get('name'),
+          Phone: f.get('phone'),
+          Suburb: f.get('suburb'),
+          'Project type': f.get('job'),
+          'Project details': f.get('details') || '(none given)'
+        })
+      })
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          if (String(data.success) === 'true') {
+            form.reset();
+            showStatus('ok', "Thanks! Your enquiry has been sent. We'll be in touch soon.");
+          } else {
+            throw new Error(data.message || 'Send failed');
+          }
+        })
+        .catch(function () {
+          showStatus('err', 'Sorry, your enquiry could not be sent. Please call 0477 845 942 or email bidnermitch@gmail.com.');
+        })
+        .finally(function () {
+          submitBtn.disabled = false;
+          submitBtn.firstChild.textContent = 'Send enquiry ';
+        });
     });
   </script>
 </body>

@@ -145,6 +145,13 @@ p { margin: 0 0 1em; }
 .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); background: #fff; box-shadow: 0 0 0 4px var(--accent-soft); }
 .full { grid-column: 1 / -1; }
 .hint { font-size: .85rem; color: var(--muted); margin: 0; text-align: center; }
+.hint a { color: var(--accent); font-weight: 600; }
+.honey { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.form-status { margin: 0; font-weight: 600; font-size: .95rem; text-align: center; }
+.form-status:empty { display: none; }
+.form-status.ok { color: #1e7a4f; background: #e6f5ec; padding: 12px 14px; border-radius: 12px; }
+.form-status.err { color: #a12a2a; background: #fbeaea; padding: 12px 14px; border-radius: 12px; }
+.btn:disabled { opacity: .7; cursor: wait; transform: none; }
 
 /* Footer */
 .footer { background: #0a1218; color: rgba(255,255,255,.6); padding: 64px 0 0; font-size: .93rem; }
