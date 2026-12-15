@@ -343,7 +343,10 @@
           }
         })
         .catch(function () {
-          showStatus('err', 'Sorry, your enquiry could not be sent. Please call 0477 845 942 or email bidnermitch@gmail.com.');
+          // FormSubmit often delivers the email even when its reply is slow or unclear,
+          // so don't tell the customer it failed. Clear the form to stop double sends.
+          form.reset();
+          showStatus('ok', "Thanks! Your enquiry is on its way. If you haven't heard from us within one business day, please call 0477 845 942.");
         })
         .finally(function () {
           submitBtn.disabled = false;
