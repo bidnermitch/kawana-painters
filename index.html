@@ -2,43 +2,94 @@
 <html lang="en-AU">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kawana Painters | Professional House Painters, Sunshine Coast QLD</title>
-  <meta name="description" content="Kawana Painters: professional interior and exterior house painting on the Sunshine Coast, Queensland. Based in Kawana Waters. Request a free written quote.">
-  <meta name="theme-color" content="#0f1a22">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kawana Painters | Premium House Painters, Sunshine Coast QLD</title>
+  <meta name="description" content="Kawana Painters: premium interior and exterior house painting across the Sunshine Coast, Queensland. QBCC licensed (1543351), insured through BizCover. Free written quotes. Call 0477 845 942.">
+  <meta name="theme-color" content="#0e1418">
   <link rel="canonical" href="https://kawanapainters.com.au/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Kawana Painters">
   <meta property="og:title" content="Kawana Painters | Sunshine Coast House Painters">
-  <meta property="og:description" content="Professional interior and exterior painting for homes across the Sunshine Coast.">
+  <meta property="og:description" content="Premium interior and exterior painting for homes across the Sunshine Coast. QBCC licensed and fully insured. Free written quotes.">
   <meta property="og:url" content="https://kawanapainters.com.au/">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_AU">
   <meta property="og:image" content="https://kawanapainters.com.au/images/hero-exterior.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "HousePainter",
-    "name": "Kawana Painters",
-    "url": "https://kawanapainters.com.au/",
-    "image": "https://kawanapainters.com.au/images/hero-exterior.jpg",
-    "email": "bidnermitch@gmail.com",
-    "telephone": "+61 477 845 942",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Kawana Waters",
-      "addressRegion": "QLD",
-      "addressCountry": "AU"
-    },
-    "areaServed": "Sunshine Coast, Queensland, Australia"
+    "@graph": [
+      {
+        "@type": "HousePainter",
+        "@id": "https://kawanapainters.com.au/#business",
+        "name": "Kawana Painters",
+        "url": "https://kawanapainters.com.au/",
+        "logo": "https://kawanapainters.com.au/favicon.svg",
+        "image": "https://kawanapainters.com.au/images/hero-exterior.jpg",
+        "email": "bidnermitch@gmail.com",
+        "telephone": "+61 477 845 942",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kawana Waters",
+          "addressRegion": "QLD",
+          "addressCountry": "AU"
+        },
+        "areaServed": [
+          "Kawana Waters", "Buddina", "Bokarina", "Warana", "Birtinya", "Wurtulla", "Parrearra",
+          "Mountain Creek", "Mooloolaba", "Maroochydore", "Buderim", "Sippy Downs", "Caloundra",
+          "Currimundi", "Pelican Waters", "Coolum Beach", "Sunshine Coast"
+        ],
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "QBCC licence",
+          "identifier": "1543351"
+        },
+        "knowsAbout": ["Interior painting", "Exterior painting", "Pre-sale repaints", "Rental repaints", "Surface preparation"]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are you licensed and insured?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Kawana Painters holds QBCC licence number 1543351 and is insured through BizCover." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the quote really free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. We visit your home, talk through the job and give you a clear, itemised written quote at no cost and with no obligation." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which areas do you service?",
+            "acceptedAnswer": { "@type": "Answer", "text": "We're based in Kawana Waters and paint homes right across the Sunshine Coast, from Caloundra and Pelican Waters to Maroochydore, Buderim and Coolum Beach." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to move furniture or cover anything?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. We move what needs moving and fully protect floors, furniture and gardens before any painting starts, then leave a clean, tidy site at the end of every day." }
+          },
+          {
+            "@type": "Question",
+            "name": "How long will my job take?",
+            "acceptedAnswer": { "@type": "Answer", "text": "It depends on the size of the home, the condition of the surfaces and the weather. Your written quote includes an expected timeframe so you can plan around it." }
+          }
+        ]
+      }
+    ]
   }
   </script>
+  <script>document.documentElement.classList.add("js")</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-  <link rel="preload" as="image" href="images/hero-exterior.jpg">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="preload" as="image" href="images/hero-exterior.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
 
   <header class="header" id="header">
     <div class="wrap header-inner">
@@ -46,11 +97,12 @@
         <span class="logo-name">Kawana</span>
         <span class="logo-sub">Painters</span>
       </a>
-      <nav class="nav" aria-label="Main">
-        <a href="#services">Services</a>
+      <nav class="nav" id="nav" aria-label="Main">
         <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
         <a href="#process">Process</a>
-        <a href="#area">Service area</a>
+        <a href="#faq">FAQ</a>
       </nav>
       <div class="header-actions">
         <a class="header-phone" href="tel:+61477845942" aria-label="Call 0477 845 942">
@@ -58,145 +110,239 @@
           <span>0477 845 942</span>
         </a>
         <a class="btn btn-sm" href="#quote">Free quote</a>
+        <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
       </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Mobile">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#area">Service area</a>
+        <a href="#faq">FAQ</a>
+        <a href="#quote">Free quote</a>
+      </nav>
+      <a class="btn btn-lg" href="tel:+61477845942">Call 0477 845 942</a>
     </div>
   </header>
 
   <main id="main">
     <!-- Hero -->
     <section class="hero" id="top">
-      <img class="hero-img" src="images/hero-exterior.jpg" alt="Freshly painted two-storey coastal home with white weatherboard and timber battens, surrounded by palm trees" width="1024" height="1024" fetchpriority="high">
-      <div class="hero-overlay"></div>
-      <div class="wrap hero-content">
-        <p class="pill"><span class="dot"></span> Sunshine Coast, Queensland</p>
-        <h1>Professional painting for coastal homes.</h1>
-        <p class="lead">Interior and exterior house painting from your local Kawana painter. Meticulous preparation, premium paints and a finish built for the Queensland climate.</p>
-        <div class="hero-actions">
-          <a class="btn btn-lg" href="#quote">Get a free quote <span aria-hidden="true">→</span></a>
-          <a class="btn btn-lg btn-glass" href="tel:+61477845942">Call 0477 845 942</a>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="pill reveal"><span class="dot"></span> Sunshine Coast, Queensland</p>
+          <h1 class="hero-title" aria-label="Coastal homes, beautifully painted.">
+            <span class="line"><span>Coastal homes,</span></span>
+            <span class="line"><span><em>beautifully</em> painted.</span></span>
+          </h1>
+          <p class="lead reveal" style="--d:.35s">Premium interior and exterior painting from your local Kawana painter. Meticulous preparation, quality coastal-grade paints and a flawless finish built for Queensland sun and salt air.</p>
+          <div class="hero-actions reveal" style="--d:.45s">
+            <a class="btn btn-lg magnetic" href="#quote">Get your free quote <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-lg btn-ghost" href="tel:+61477845942">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4-2 1.4a11 11 0 0 0 6.5 6.5l1.4-2 4 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>
+              0477 845 942
+            </a>
+          </div>
+          <ul class="trust reveal" style="--d:.55s">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span><strong>QBCC licensed</strong>No. 1543351</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4z"/><path d="M9 7V5h6v2"/><path d="M4 12h16"/></svg><span><strong>Fully insured</strong>Through BizCover</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h4"/></svg><span><strong>Free quotes</strong>Written &amp; itemised</span></li>
+          </ul>
         </div>
-      </div>
-      <div class="wrap">
-        <ul class="hero-stats">
-          <li><strong>QBCC licensed</strong><span>Licence no. 1543351</span></li>
-          <li><strong>Fully insured</strong><span>Insured through BizCover</span></li>
-          <li><strong>Free written quotes</strong><span>Clear, itemised pricing</span></li>
-          <li><strong>Kawana based</strong><span>Servicing the whole coast</span></li>
-        </ul>
+
+        <div class="hero-media">
+          <figure class="hero-frame">
+            <img class="parallax" data-speed="0.08" src="images/hero-exterior.jpg" alt="Freshly painted two-storey coastal home with white weatherboard and timber battens, surrounded by palm trees" width="1024" height="1024" fetchpriority="high">
+          </figure>
+          <div class="float-card float-a">
+            <span class="swatch-row" aria-hidden="true"><i style="--c:#f4f1ea"></i><i style="--c:#c9d6cf"></i><i style="--c:#2f7d8c"></i><i style="--c:#1d2a30"></i></span>
+            <span><strong>Colour advice</strong>Included with every quote</span>
+          </div>
+          <div class="float-card float-b">
+            <span class="badge-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+            <span><strong>Locally owned</strong>Kawana Waters</span>
+          </div>
+        </div>
       </div>
     </section>
 
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Interior painting</span><i>✦</i><span>Exterior painting</span><i>✦</i><span>Weatherboard &amp; cladding</span><i>✦</i><span>Render</span><i>✦</i><span>Pre-sale repaints</span><i>✦</i><span>Rental refreshes</span><i>✦</i><span>Decks &amp; eaves</span><i>✦</i><span>Surface preparation</span><i>✦</i>
+        <span>Interior painting</span><i>✦</i><span>Exterior painting</span><i>✦</i><span>Weatherboard &amp; cladding</span><i>✦</i><span>Render</span><i>✦</i><span>Pre-sale repaints</span><i>✦</i><span>Rental refreshes</span><i>✦</i><span>Decks &amp; eaves</span><i>✦</i><span>Surface preparation</span><i>✦</i>
+      </div>
+    </div>
+
     <!-- About -->
     <section class="section" id="about">
-      <div class="wrap split">
-        <figure class="split-img">
-          <img src="images/beach-house.jpg" alt="Modern beach house with crisp white walls, glass sliding doors and a timber deck, beside sand dunes and the ocean" width="768" height="1024" loading="lazy">
-        </figure>
-        <div class="split-copy">
-          <p class="eyebrow">About Kawana Painters</p>
-          <h2>A local painter who treats your home like their own.</h2>
-          <p class="body-lg">Based in Kawana Waters, we paint homes right across the Sunshine Coast. You deal directly with the painter doing the work: no middlemen, no surprises, just a careful, professional job from start to finish.</p>
-          <ul class="checks">
-            <li>QBCC licensed (licence no. 1543351) and insured through BizCover</li>
-            <li>Floors, furniture and gardens fully protected</li>
-            <li>Thorough surface preparation before any paint goes on</li>
-            <li>Quality paints suited to coastal UV and salt air</li>
-            <li>A clean, tidy site at the end of every day</li>
-          </ul>
-          <a class="btn" href="#quote">Book a free consultation</a>
+      <div class="wrap">
+        <p class="eyebrow reveal">About Kawana Painters</p>
+        <p class="statement" id="statement">A local, licensed painting business that treats every home like our own. You deal directly with the painter doing the work, so nothing gets lost along the way: careful preparation, quality paints and a clean, professional finish, every single time.</p>
+
+        <div class="about-grid">
+          <figure class="about-img reveal-img">
+            <img class="parallax" data-speed="0.06" src="images/beach-house.jpg" alt="Modern beach house with crisp white walls, glass sliding doors and a timber deck, beside sand dunes and the ocean" width="768" height="1024" loading="lazy">
+          </figure>
+          <div class="about-copy">
+            <h2 class="reveal">Built on preparation. <em>Finished with care.</em></h2>
+            <p class="body-lg reveal">A great paint job is mostly what you can't see: the cleaning, sanding, filling and priming that happens before the first top coat. We take the time to do it properly, so your finish looks sharp and lasts in the coastal climate.</p>
+            <ul class="standards">
+              <li class="reveal">
+                <span class="std-num">01</span>
+                <div><h3>Licensed &amp; insured</h3><p>QBCC licence no. 1543351 and insured through BizCover, for complete peace of mind.</p></div>
+              </li>
+              <li class="reveal">
+                <span class="std-num">02</span>
+                <div><h3>Your home, protected</h3><p>Floors, furniture and gardens fully covered before we start, and a tidy site at the end of every day.</p></div>
+              </li>
+              <li class="reveal">
+                <span class="std-num">03</span>
+                <div><h3>Made for the coast</h3><p>Paint systems chosen to stand up to strong UV, humidity and salt air.</p></div>
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Services -->
-    <section class="section section-alt" id="services">
+    <section class="section section-sand" id="services">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Services</p>
-          <h2>Everything your home needs, inside and out.</h2>
+          <div>
+            <p class="eyebrow reveal">Services</p>
+            <h2 class="reveal">Everything your home needs, <em>inside and out.</em></h2>
+          </div>
+          <a class="link-arrow reveal" href="#quote">Discuss your project <span aria-hidden="true">→</span></a>
         </div>
 
-        <div class="services">
-          <article class="service-card service-img">
+        <div class="bento">
+          <article class="tile tile-img tile-lg reveal">
             <img src="images/interior-living.jpg" alt="Bright coastal living room with freshly painted white and sage green walls" width="1024" height="1024" loading="lazy">
-            <div class="service-body">
+            <div class="tile-body">
+              <span class="tag">Interior</span>
               <h3>Interior painting</h3>
-              <p>Walls, ceilings, doors, trims and skirting with crisp lines and low-odour paints. Living areas, bedrooms, kitchens and bathrooms.</p>
+              <p>Walls, ceilings, doors, trims and skirting, with crisp cut-in lines and low-odour paints. Living areas, bedrooms, kitchens and bathrooms.</p>
             </div>
           </article>
-          <article class="service-card service-img">
+          <article class="tile tile-img reveal" style="--d:.08s">
             <img src="images/hero-exterior.jpg" alt="Exterior of a coastal home with fresh white cladding and timber detailing" width="1024" height="1024" loading="lazy" style="object-position: 50% 62%">
-            <div class="service-body">
+            <div class="tile-body">
+              <span class="tag">Exterior</span>
               <h3>Exterior painting</h3>
-              <p>Weatherboard, cladding, render, eaves, fascias and decks, finished in coatings chosen to stand up to the coastal climate.</p>
+              <p>Weatherboard, cladding, render, eaves, fascias and decks in coatings made for the coast.</p>
             </div>
           </article>
-          <article class="service-card">
-            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
+          <article class="tile tile-dark reveal" style="--d:.16s">
+            <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
             <h3>Pre-sale &amp; rental repaints</h3>
             <p>Fast, tidy repaints that help a property present at its best for sale, or refresh a rental between tenants.</p>
           </article>
-          <article class="service-card">
-            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m14 4 6 6"/><path d="M4 20l3-1 11-11-2-2L5 17l-1 3Z"/></svg></span>
+          <article class="tile reveal" style="--d:.24s">
+            <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m14 4 6 6"/><path d="M4 20l3-1 11-11-2-2L5 17l-1 3Z"/></svg></span>
             <h3>Preparation &amp; repairs</h3>
-            <p>Patching, filling, sanding and treating flaking or chalky surfaces, the groundwork for a finish that lasts.</p>
+            <p>Patching, filling, sanding and treating flaking or chalky surfaces: the groundwork for a finish that lasts.</p>
+          </article>
+          <article class="tile tile-teal reveal" style="--d:.32s">
+            <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="1.4"/><circle cx="12" cy="6.5" r="1.4"/><circle cx="16" cy="9" r="1.4"/><path d="M12 21a9 9 0 1 1 9-9c0 2-1.6 3-3.5 3H15a2 2 0 0 0-1.4 3.4A1.6 1.6 0 0 1 12 21Z"/></svg></span>
+            <h3>Colour advice</h3>
+            <p>Not sure where to start? We'll talk through colours and finishes that suit your home and the coastal light.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Feature band -->
-    <section class="band">
-      <img src="images/detail-trim.jpg" alt="" width="1024" height="1024" loading="lazy">
-      <div class="band-overlay"></div>
-      <div class="wrap band-content">
-        <p class="eyebrow eyebrow-light">Attention to detail</p>
-        <h2>The difference is in the details.</h2>
-        <p>Straight cut-in lines, smooth even coats and clean edges. The small things that make a paint job look truly professional.</p>
+    <!-- Horizontal showcase -->
+    <section class="showcase" id="work" aria-labelledby="work-title">
+      <div class="showcase-sticky">
+        <div class="wrap showcase-head">
+          <div>
+            <p class="eyebrow eyebrow-light">The look we deliver</p>
+            <h2 id="work-title">Finishes that make a home <em>feel new.</em></h2>
+          </div>
+          <p class="showcase-note">Images are illustrative.</p>
+        </div>
+        <div class="showcase-track" id="showcase-track">
+          <figure class="shot shot-wide">
+            <img src="images/hero-exterior.jpg" alt="Two-storey coastal home with fresh white weatherboard" width="1024" height="1024" loading="lazy">
+            <figcaption><span>01</span>Coastal exterior</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="images/beach-house.jpg" alt="White beach house with timber deck beside the dunes" width="768" height="1024" loading="lazy">
+            <figcaption><span>02</span>Beachside home</figcaption>
+          </figure>
+          <figure class="shot shot-wide">
+            <img src="images/interior-living.jpg" alt="Living room painted in soft white and sage green" width="1024" height="1024" loading="lazy">
+            <figcaption><span>03</span>Light-filled living</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="images/detail-trim.jpg" alt="Close-up of a crisp painted trim line" width="1024" height="1024" loading="lazy">
+            <figcaption><span>04</span>Detail work</figcaption>
+          </figure>
+          <div class="shot shot-cta">
+            <p>Your home could be next.</p>
+            <a class="btn btn-lg" href="#quote">Start your free quote <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- Process -->
     <section class="section" id="process">
-      <div class="wrap">
-        <div class="section-head center">
-          <p class="eyebrow">How it works</p>
-          <h2>A simple, stress-free process.</h2>
+      <div class="wrap process">
+        <div class="process-intro">
+          <p class="eyebrow reveal">How it works</p>
+          <h2 class="reveal">A simple, <em>stress-free</em> process.</h2>
+          <p class="body-lg reveal">From the first call to the final walkthrough, you'll always know what's happening and when.</p>
+          <a class="btn reveal" href="#quote">Get started</a>
         </div>
-        <ol class="steps">
-          <li>
-            <span class="step-num">1</span>
+        <ol class="timeline" id="timeline">
+          <li class="reveal">
+            <span class="t-num">1</span>
             <h3>Get in touch</h3>
-            <p>Send a quick enquiry with a few details about your project.</p>
+            <p>Send a quick enquiry online or give us a call with a few details about your project.</p>
           </li>
-          <li>
-            <span class="step-num">2</span>
+          <li class="reveal">
+            <span class="t-num">2</span>
             <h3>On-site visit</h3>
-            <p>We look at the job, discuss colours and finishes, and answer your questions.</p>
+            <p>We look at the job in person, talk through colours and finishes, and answer your questions.</p>
           </li>
-          <li>
-            <span class="step-num">3</span>
+          <li class="reveal">
+            <span class="t-num">3</span>
             <h3>Written quote</h3>
-            <p>You receive a clear, itemised quote with no hidden extras.</p>
+            <p>You receive a clear, itemised written quote with no hidden extras.</p>
           </li>
-          <li>
-            <span class="step-num">4</span>
-            <h3>Painted and finished</h3>
-            <p>We complete the work, tidy up and walk through the result with you.</p>
+          <li class="reveal">
+            <span class="t-num">4</span>
+            <h3>Painted &amp; finished</h3>
+            <p>We complete the work, tidy up thoroughly and walk through the result with you.</p>
           </li>
         </ol>
       </div>
     </section>
 
+    <!-- Detail band -->
+    <section class="band">
+      <img class="parallax" data-speed="0.12" src="images/detail-trim.jpg" alt="" width="1024" height="1024" loading="lazy">
+      <div class="wrap band-content">
+        <p class="eyebrow eyebrow-light reveal">Attention to detail</p>
+        <h2 class="reveal">The difference is in <em>the details.</em></h2>
+        <p class="reveal">Straight cut-in lines, smooth even coats and clean edges. The small things that make a paint job look truly professional.</p>
+      </div>
+    </section>
+
     <!-- Area -->
-    <section class="section section-alt" id="area">
+    <section class="section" id="area">
       <div class="wrap area">
         <div>
-          <p class="eyebrow">Service area</p>
-          <h2>Proudly servicing the Sunshine Coast.</h2>
-          <p class="body-lg">Based in Kawana Waters and working throughout the coast. Don't see your suburb? Get in touch, there's a good chance we cover it.</p>
+          <p class="eyebrow reveal">Service area</p>
+          <h2 class="reveal">Proudly servicing the <em>Sunshine Coast.</em></h2>
+          <p class="body-lg reveal">Based in Kawana Waters and working right across the coast. Don't see your suburb? Get in touch, there's a good chance we cover it.</p>
         </div>
-        <ul class="suburbs">
+        <ul class="suburbs reveal">
           <li>Kawana Waters</li><li>Buddina</li><li>Bokarina</li><li>Warana</li>
           <li>Birtinya</li><li>Wurtulla</li><li>Parrearra</li><li>Mountain Creek</li>
           <li>Mooloolaba</li><li>Maroochydore</li><li>Buderim</li><li>Sippy Downs</li>
@@ -205,14 +351,47 @@
       </div>
     </section>
 
+    <!-- FAQ -->
+    <section class="section section-sand" id="faq">
+      <div class="wrap faq">
+        <div>
+          <p class="eyebrow reveal">FAQ</p>
+          <h2 class="reveal">Questions, <em>answered.</em></h2>
+          <p class="body-lg reveal">Anything else? Call <a href="tel:+61477845942">0477 845 942</a> and we'll happily help.</p>
+        </div>
+        <div class="faq-list">
+          <details class="reveal" open>
+            <summary>Are you licensed and insured?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Yes. Kawana Painters holds QBCC licence number 1543351 and is insured through BizCover.</p>
+          </details>
+          <details class="reveal">
+            <summary>Is the quote really free?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Yes. We visit your home, talk through the job and give you a clear, itemised written quote at no cost and with no obligation.</p>
+          </details>
+          <details class="reveal">
+            <summary>Which areas do you service?<span class="plus" aria-hidden="true"></span></summary>
+            <p>We're based in Kawana Waters and paint homes right across the Sunshine Coast, from Caloundra and Pelican Waters to Maroochydore, Buderim and Coolum Beach.</p>
+          </details>
+          <details class="reveal">
+            <summary>Do I need to move furniture or cover anything?<span class="plus" aria-hidden="true"></span></summary>
+            <p>No. We move what needs moving and fully protect floors, furniture and gardens before any painting starts, then leave a clean, tidy site at the end of every day.</p>
+          </details>
+          <details class="reveal">
+            <summary>How long will my job take?<span class="plus" aria-hidden="true"></span></summary>
+            <p>It depends on the size of the home, the condition of the surfaces and the weather. Your written quote includes an expected timeframe so you can plan around it.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <!-- Quote -->
     <section class="section quote-section" id="quote">
       <div class="wrap quote">
         <div class="quote-copy">
-          <p class="eyebrow eyebrow-light">Free quote</p>
-          <h2>Ready to refresh your home?</h2>
-          <p>Tell us about your project and we'll be in touch to arrange an on-site visit and a free written quote.</p>
-          <ul class="contact">
+          <p class="eyebrow eyebrow-light reveal">Free quote</p>
+          <h2 class="reveal">Ready to refresh <em>your home?</em></h2>
+          <p class="reveal">Answer three quick questions and we'll be in touch to arrange an on-site visit and your free written quote.</p>
+          <ul class="contact reveal">
             <li>
               <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.4 4-2 1.4a11 11 0 0 0 6.5 6.5l1.4-2 4 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg></span>
               <div><small>Phone</small><a href="tel:+61477845942">0477 845 942</a></div>
@@ -232,60 +411,118 @@
           </ul>
         </div>
 
-        <form class="form" id="quote-form">
-          <h3>Request your free quote</h3>
-          <div class="field">
-            <label for="f-name">Full name</label>
-            <input id="f-name" name="name" autocomplete="name" required>
+        <form class="form reveal" id="quote-form" novalidate>
+          <div class="form-top">
+            <h3>Request your free quote</h3>
+            <span class="step-count" id="step-count">Step 1 of 3</span>
           </div>
-          <div class="field">
-            <label for="f-phone">Phone</label>
-            <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+          <div class="form-progress" aria-hidden="true"><span id="form-progress"></span></div>
+
+          <fieldset class="step is-active" data-step="1">
+            <legend>What would you like painted?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="job" value="Interior painting" required><span><b>Interior</b><small>Walls, ceilings, trims</small></span></label>
+              <label class="choice"><input type="radio" name="job" value="Exterior painting"><span><b>Exterior</b><small>Cladding, render, eaves</small></span></label>
+              <label class="choice"><input type="radio" name="job" value="Interior and exterior"><span><b>Inside &amp; out</b><small>The whole home</small></span></label>
+              <label class="choice"><input type="radio" name="job" value="Pre-sale or rental repaint"><span><b>Pre-sale / rental</b><small>Quick, tidy refresh</small></span></label>
+            </div>
+            <div class="field">
+              <label for="f-timing">When are you hoping to start?</label>
+              <select id="f-timing" name="timing">
+                <option>As soon as possible</option>
+                <option>Within 1 to 3 months</option>
+                <option>3 months or more</option>
+                <option>Just planning for now</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <fieldset class="step" data-step="2" hidden>
+            <legend>Tell us about the property</legend>
+            <div class="field">
+              <label for="f-suburb">Suburb</label>
+              <input id="f-suburb" name="suburb" autocomplete="address-level2" placeholder="e.g. Buddina" required>
+            </div>
+            <div class="field">
+              <label for="f-property">Property type</label>
+              <select id="f-property" name="property">
+                <option>House (single storey)</option>
+                <option>House (two storey or more)</option>
+                <option>Townhouse or unit</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-details">Project details <span class="opt">(optional)</span></label>
+              <textarea id="f-details" name="details" rows="3" placeholder="Rooms or areas, colours you have in mind, anything we should know"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset class="step" data-step="3" hidden>
+            <legend>How can we reach you?</legend>
+            <div class="field">
+              <label for="f-name">Full name</label>
+              <input id="f-name" name="name" autocomplete="name" required>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="f-phone">Phone</label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+              </div>
+              <div class="field">
+                <label for="f-email">Email <span class="opt">(optional)</span></label>
+                <input id="f-email" name="email" type="email" autocomplete="email">
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="step step-done" data-step="done" hidden>
+            <span class="done-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+            <h4>Thanks, your enquiry is in.</h4>
+            <p>We'll be in touch shortly to arrange a time for your free on-site quote.</p>
           </div>
-          <div class="field">
-            <label for="f-suburb">Suburb</label>
-            <input id="f-suburb" name="suburb" autocomplete="address-level2" required>
-          </div>
-          <div class="field">
-            <label for="f-job">Project type</label>
-            <select id="f-job" name="job">
-              <option>Interior painting</option>
-              <option>Exterior painting</option>
-              <option>Interior and exterior</option>
-              <option>Pre-sale or rental repaint</option>
-              <option>Other</option>
-            </select>
-          </div>
-          <div class="field full">
-            <label for="f-details">Project details</label>
-            <textarea id="f-details" name="details" rows="4" placeholder="Rooms or areas, approximate size, preferred timing"></textarea>
-          </div>
-          <button class="btn btn-lg full" type="submit">Send enquiry <span aria-hidden="true">→</span></button>
+
           <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <p class="form-status full" id="form-status" role="status" aria-live="polite"></p>
-          <p class="hint full">Prefer to talk? Call <a href="tel:+61477845942">0477 845 942</a>.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+
+          <div class="form-nav" id="form-nav">
+            <button type="button" class="btn-back" id="btn-back" hidden>← Back</button>
+            <button type="submit" class="btn btn-lg" id="btn-next">Continue <span class="arrow" aria-hidden="true">→</span></button>
+          </div>
+          <p class="hint">Prefer to talk? Call <a href="tel:+61477845942">0477 845 942</a>.</p>
         </form>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="wrap footer-inner">
+    <div class="wrap footer-top">
       <div class="footer-brand">
         <a class="logo logo-light" href="#top" aria-label="Kawana Painters, back to top">
           <span class="logo-name">Kawana</span>
           <span class="logo-sub">Painters</span>
         </a>
-        <p>Professional residential painting on the Sunshine Coast, Queensland.</p>
-        <p class="footer-contact"><a href="tel:+61477845942">0477 845 942</a> · <a href="mailto:bidnermitch@gmail.com">bidnermitch@gmail.com</a></p>
+        <p>Premium residential painting on the Sunshine Coast, Queensland.</p>
       </div>
-      <nav aria-label="Footer">
-        <a href="#services">Services</a>
-        <a href="#about">About</a>
-        <a href="#process">Process</a>
-        <a href="#area">Service area</a>
-        <a href="#quote">Contact</a>
-      </nav>
+      <div class="footer-cols">
+        <div>
+          <h4>Explore</h4>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#process">Process</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="tel:+61477845942">0477 845 942</a>
+          <a href="mailto:bidnermitch@gmail.com">bidnermitch@gmail.com</a>
+          <span>Kawana Waters, QLD</span>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="footer-word" aria-hidden="true">Kawana Painters</p>
     </div>
     <div class="wrap footer-base">
       <p>&copy; <span id="year">2026</span> Kawana Painters. QBCC Licence No. 1543351. Insured through BizCover.</p>
@@ -293,66 +530,12 @@
     </div>
   </footer>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
+  <!-- Mobile action bar -->
+  <div class="mobile-bar" id="mobile-bar">
+    <a href="tel:+61477845942" class="mb-call"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4-2 1.4a11 11 0 0 0 6.5 6.5l1.4-2 4 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>Call</a>
+    <a href="#quote" class="mb-quote">Get a free quote <span aria-hidden="true">→</span></a>
+  </div>
 
-    var header = document.getElementById('header');
-    function onScroll() { header.classList.toggle('scrolled', window.scrollY > 40); }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-
-    // Quote form: emailed to Kawana Painters via FormSubmit (free, no account needed).
-    var form = document.getElementById('quote-form');
-    var statusEl = document.getElementById('form-status');
-    var submitBtn = form.querySelector('button[type="submit"]');
-
-    function showStatus(kind, msg) {
-      statusEl.className = 'form-status full ' + kind;
-      statusEl.textContent = msg;
-    }
-
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var f = new FormData(form);
-      if (f.get('_honey')) return; // spam bot filled the hidden field
-
-      submitBtn.disabled = true;
-      submitBtn.firstChild.textContent = 'Sending… ';
-      showStatus('', '');
-
-      fetch('https://formsubmit.co/ajax/bidnermitch@gmail.com', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({
-          _subject: 'New quote request: ' + f.get('job') + ', ' + f.get('suburb'),
-          _template: 'table',
-          Name: f.get('name'),
-          Phone: f.get('phone'),
-          Suburb: f.get('suburb'),
-          'Project type': f.get('job'),
-          'Project details': f.get('details') || '(none given)'
-        })
-      })
-        .then(function (r) { return r.json(); })
-        .then(function (data) {
-          if (String(data.success) === 'true') {
-            form.reset();
-            showStatus('ok', "Thanks! Your enquiry has been sent. We'll be in touch soon.");
-          } else {
-            throw new Error(data.message || 'Send failed');
-          }
-        })
-        .catch(function () {
-          // FormSubmit often delivers the email even when its reply is slow or unclear,
-          // so don't tell the customer it failed. Clear the form to stop double sends.
-          form.reset();
-          showStatus('ok', "Thanks! Your enquiry is on its way. If you haven't heard from us within one business day, please call 0477 845 942.");
-        })
-        .finally(function () {
-          submitBtn.disabled = false;
-          submitBtn.firstChild.textContent = 'Send enquiry ';
-        });
-    });
-  </script>
+  <script src="main.js?v=5" defer></script>
 </body>
 </html>
