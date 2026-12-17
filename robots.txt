@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kawanapainters.com.au/sitemap.xml
+Sitemap: https://headlandpainting.com.au/sitemap.xml
