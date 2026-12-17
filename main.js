@@ -1,4 +1,4 @@
-/* Kawana Painters — site interactions */
+/* Headland Painting — site interactions */
 (function () {
   'use strict';
   var root = document.documentElement;
